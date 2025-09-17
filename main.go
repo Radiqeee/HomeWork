@@ -10,4 +10,16 @@ func main() {
 	)
 
 	fmt.Println(EurToRub)
+	input()
+}
+
+func input () {
+    var sum int
+    fmt.Print("Введите сумму: ")
+    fmt.Scan(&sum)
+    fmt.Println("Вы ввели сумму:", sum)
+}
+
+func calculate (sum int, originalCurrency, targetCurrency string) {
+	
 }
